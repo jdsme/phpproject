@@ -1,0 +1,19 @@
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs & temp files
+*.log
+*.tmp
+
+# Environment variables
+.env
+
+# Composer dependencies (if you use it later)
+/vendor/
+
+
+Add gitignore
